@@ -1,0 +1,10 @@
+name: session-tracker
+version: 1.0.0
+description: "Track session IDs per working directory. Writes session_id to .hermes-session on finalize; on start, checks for previous session and hints resume command."
+author: "user"
+hooks:
+  - on_session_start
+  - on_session_finalize
+commands:
+  - name: fork-session
+    description: "Print the command to resume the previous session in this directory"
